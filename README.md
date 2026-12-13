@@ -2,7 +2,7 @@
 
 **Live Dashboard:** https://yasminsanjida2006-cmd.github.io/Sales-Customer-Analysis-Dashboard/dashboard.html
 
-![Dashboard Preview](Screenshot_2026-12-13_162535.png)
+![Dashboard Preview](Screenshot%202026-12-13%20162535.png)
 
 An end-to-end data analysis project on the Superstore dataset, using SQL and Python.
 
